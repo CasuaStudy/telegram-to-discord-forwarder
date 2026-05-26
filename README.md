@@ -1,6 +1,6 @@
-# Telegram to Discord Forwarder (English)
+# Telegram to Discord Forwarder & Auto-Translator (English)
 
-A lightweight Python script that listens to a specific Telegram channel, automatically translates English messages to Chinese, and forwards both the original and translated text to a Discord channel via Webhook.
+A lightweight Python script that listens to a specific Telegram channel, **automatically translates English messages to Chinese**, and forwards both the original English text and the Chinese translation to a Discord channel via Webhook.
 
 [中文文档向下滚动 / Scroll down for Chinese Documentation](#telegram-到-discord-消息转发器-中文)
 
@@ -53,9 +53,9 @@ A lightweight Python script that listens to a specific Telegram channel, automat
 
 ---
 
-# Telegram 到 Discord 消息转发器 (中文)
+# Telegram 到 Discord 消息转发器与自动翻译机 (中文)
 
-一个轻量级的 Python 脚本，它可以监听指定的 Telegram 频道，自动将英文消息翻译成中文，并通过 Webhook 将原文和翻译一起转发到 Discord 频道。
+一个轻量级的 Python 脚本，它可以监听指定的 Telegram 频道，**自动将截获的英文消息翻译成中文**，并通过 Webhook 将“英文原文”和“中文翻译”同时转发到您的 Discord 频道。
 
 ## 功能特点
 - **自动翻译**：使用 `deep-translator`（谷歌翻译后端，免费且稳定）自动将英文文本翻译为中文。
